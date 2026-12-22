@@ -11,9 +11,9 @@ window.__SERENITY_REPORT_DATA__ = {
       "compromised": 0,
       "error": 0
     },
-    "duration": 1127,
-    "startedAt": "2026-12-19T06:27:55.986Z",
-    "finishedAt": "2026-12-19T06:27:57.113Z",
+    "duration": 934,
+    "startedAt": "2026-12-22T01:08:20.697Z",
+    "finishedAt": "2026-12-22T01:08:21.631Z",
     "testRunner": "Mocha"
   },
   "scenarios": [
@@ -21,8 +21,8 @@ window.__SERENITY_REPORT_DATA__ = {
       "name": "tells people what they're reading",
       "category": "serenity-js website",
       "outcome": "SUCCESS",
-      "duration": 1127,
-      "startedAt": "2026-12-19T06:27:55.986Z",
+      "duration": 934,
+      "startedAt": "2026-12-22T01:08:20.697Z",
       "source": {
         "path": "/__w/serenity-js-mocha-protractor-template/serenity-js-mocha-protractor-template/spec/serenity-js_website.spec.ts"
       },
@@ -55,7 +55,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "duration": 6,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-19T06:27:56.002Z",
+          "startedAt": "2026-12-22T01:08:20.719Z",
           "location": {
             "path": "/__w/serenity-js-mocha-protractor-template/serenity-js-mocha-protractor-template/spec/serenity-js_website.spec.ts",
             "line": 12,
@@ -63,7 +63,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/4374/serenity-js-mocha-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-alice-disables-synchronisation-with--9f32f42d7f.png",
+              "path": "test-runs/4378/serenity-js-mocha-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-alice-disables-synchronisation-with--9f32f42d7f.png",
               "type": "screenshot"
             }
           ]
@@ -71,10 +71,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Alice navigates to \"https://serenity-js.org\"",
           "outcome": "SUCCESS",
-          "duration": 950,
+          "duration": 728,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-19T06:27:56.040Z",
+          "startedAt": "2026-12-22T01:08:20.766Z",
           "location": {
             "path": "/__w/serenity-js-mocha-protractor-template/serenity-js-mocha-protractor-template/spec/serenity-js_website.spec.ts",
             "line": 13,
@@ -82,7 +82,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/4374/serenity-js-mocha-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-alice-navigates-to--https---serenity-59c8d4a215.png",
+              "path": "test-runs/4378/serenity-js-mocha-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-alice-navigates-to--https---serenity-59c8d4a215.png",
               "type": "screenshot"
             }
           ]
@@ -90,10 +90,10 @@ window.__SERENITY_REPORT_DATA__ = {
         {
           "name": "Alice ensures that <<current page>>.title() does include \"Serenity/JS\"",
           "outcome": "SUCCESS",
-          "duration": 9,
+          "duration": 13,
           "children": [],
           "type": "Interaction",
-          "startedAt": "2026-12-19T06:27:57.030Z",
+          "startedAt": "2026-12-22T01:08:21.555Z",
           "location": {
             "path": "/__w/serenity-js-mocha-protractor-template/serenity-js-mocha-protractor-template/spec/serenity-js_website.spec.ts",
             "line": 14,
@@ -101,7 +101,7 @@ window.__SERENITY_REPORT_DATA__ = {
           },
           "artifacts": [
             {
-              "path": "test-runs/4374/serenity-js-mocha-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-alice-ensures-that---current-page----59c8d4a215.png",
+              "path": "test-runs/4378/serenity-js-mocha-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-alice-ensures-that---current-page----59c8d4a215.png",
               "type": "screenshot"
             }
           ]
@@ -112,6 +112,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4137",
           "timestamp": "2026-08-17T18:46:31.378Z",
+          "startedAt": "2026-08-17T18:46:31.378Z",
           "duration": 1541,
           "activities": [
             {
@@ -177,6 +178,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4142",
           "timestamp": "2026-08-17T18:53:13.908Z",
+          "startedAt": "2026-08-17T18:53:13.908Z",
           "duration": 850,
           "activities": [
             {
@@ -242,6 +244,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4146",
           "timestamp": "2026-08-18T09:14:50.649Z",
+          "startedAt": "2026-08-18T09:14:50.649Z",
           "duration": 1224,
           "activities": [
             {
@@ -307,6 +310,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4147",
           "timestamp": "2026-08-18T09:15:16.840Z",
+          "startedAt": "2026-08-18T09:15:16.840Z",
           "duration": 1282,
           "activities": [
             {
@@ -372,6 +376,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4148",
           "timestamp": "2026-08-18T09:15:07.794Z",
+          "startedAt": "2026-08-18T09:15:07.794Z",
           "duration": 769,
           "activities": [
             {
@@ -437,6 +442,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4151",
           "timestamp": "2026-08-18T09:18:12.185Z",
+          "startedAt": "2026-08-18T09:18:12.185Z",
           "duration": 980,
           "activities": [
             {
@@ -502,6 +508,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4153",
           "timestamp": "2026-08-18T10:36:39.393Z",
+          "startedAt": "2026-08-18T10:36:39.393Z",
           "duration": 1097,
           "activities": [
             {
@@ -567,6 +574,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4156",
           "timestamp": "2026-08-20T11:16:13.662Z",
+          "startedAt": "2026-08-20T11:16:13.662Z",
           "duration": 1120,
           "activities": [
             {
@@ -632,6 +640,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4159",
           "timestamp": "2026-08-20T12:44:30.750Z",
+          "startedAt": "2026-08-20T12:44:30.750Z",
           "duration": 1069,
           "activities": [
             {
@@ -697,6 +706,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4162",
           "timestamp": "2026-08-21T04:48:10.009Z",
+          "startedAt": "2026-08-21T04:48:10.009Z",
           "duration": 1529,
           "activities": [
             {
@@ -762,6 +772,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4169",
           "timestamp": "2026-08-27T01:44:24.700Z",
+          "startedAt": "2026-08-27T01:44:24.700Z",
           "duration": 1206,
           "activities": [
             {
@@ -827,6 +838,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4172",
           "timestamp": "2026-08-27T11:31:21.898Z",
+          "startedAt": "2026-08-27T11:31:21.898Z",
           "duration": 2352,
           "activities": [
             {
@@ -892,6 +904,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4176",
           "timestamp": "2026-08-31T04:44:44.551Z",
+          "startedAt": "2026-08-31T04:44:44.551Z",
           "duration": 713,
           "activities": [
             {
@@ -957,6 +970,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4184",
           "timestamp": "2026-09-04T17:40:50.177Z",
+          "startedAt": "2026-09-04T17:40:50.177Z",
           "duration": 1228,
           "activities": [
             {
@@ -1022,6 +1036,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4193",
           "timestamp": "2026-09-10T03:10:43.525Z",
+          "startedAt": "2026-09-10T03:10:43.525Z",
           "duration": 1633,
           "activities": [
             {
@@ -1087,6 +1102,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4196",
           "timestamp": "2026-09-10T09:41:50.115Z",
+          "startedAt": "2026-09-10T09:41:50.115Z",
           "duration": 886,
           "activities": [
             {
@@ -1152,6 +1168,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4202",
           "timestamp": "2026-09-11T00:18:29.218Z",
+          "startedAt": "2026-09-11T00:18:29.218Z",
           "duration": 1060,
           "activities": [
             {
@@ -1217,6 +1234,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4211",
           "timestamp": "2026-09-16T02:46:28.399Z",
+          "startedAt": "2026-09-16T02:46:28.399Z",
           "duration": 1301,
           "activities": [
             {
@@ -1282,6 +1300,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4214",
           "timestamp": "2026-09-16T04:39:20.351Z",
+          "startedAt": "2026-09-16T04:39:20.351Z",
           "duration": 903,
           "activities": [
             {
@@ -1347,6 +1366,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4221",
           "timestamp": "2026-09-19T06:11:44.119Z",
+          "startedAt": "2026-09-19T06:11:44.119Z",
           "duration": 1099,
           "activities": [
             {
@@ -1412,6 +1432,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4230",
           "timestamp": "2026-09-26T07:54:44.141Z",
+          "startedAt": "2026-09-26T07:54:44.141Z",
           "duration": 924,
           "activities": [
             {
@@ -1477,6 +1498,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4238",
           "timestamp": "2026-10-02T05:12:24.324Z",
+          "startedAt": "2026-10-02T05:12:24.324Z",
           "duration": 1606,
           "activities": [
             {
@@ -1542,6 +1564,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4247",
           "timestamp": "2026-10-08T07:48:52.619Z",
+          "startedAt": "2026-10-08T07:48:52.619Z",
           "duration": 944,
           "activities": [
             {
@@ -1607,6 +1630,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4252",
           "timestamp": "2026-10-09T06:36:52.064Z",
+          "startedAt": "2026-10-09T06:36:52.064Z",
           "duration": 1012,
           "activities": [
             {
@@ -1672,6 +1696,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4256",
           "timestamp": "2026-10-10T06:33:25.602Z",
+          "startedAt": "2026-10-10T06:33:25.602Z",
           "duration": 1044,
           "activities": [
             {
@@ -1737,6 +1762,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4259",
           "timestamp": "2026-10-11T05:29:43.678Z",
+          "startedAt": "2026-10-11T05:29:43.678Z",
           "duration": 1254,
           "activities": [
             {
@@ -1802,6 +1828,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4265",
           "timestamp": "2026-10-13T17:47:08.240Z",
+          "startedAt": "2026-10-13T17:47:08.240Z",
           "duration": 918,
           "activities": [
             {
@@ -1867,6 +1894,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4270",
           "timestamp": "2026-10-14T21:55:34.505Z",
+          "startedAt": "2026-10-14T21:55:34.505Z",
           "duration": 1531,
           "activities": [
             {
@@ -1932,6 +1960,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4273",
           "timestamp": "2026-10-15T09:58:30.922Z",
+          "startedAt": "2026-10-15T09:58:30.922Z",
           "duration": 1242,
           "activities": [
             {
@@ -1997,6 +2026,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4281",
           "timestamp": "2026-10-21T18:10:41.623Z",
+          "startedAt": "2026-10-21T18:10:41.623Z",
           "duration": 1129,
           "activities": [
             {
@@ -2062,6 +2092,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4291",
           "timestamp": "2026-10-28T23:58:56.557Z",
+          "startedAt": "2026-10-28T23:58:56.557Z",
           "duration": 1393,
           "activities": [
             {
@@ -2127,6 +2158,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4296",
           "timestamp": "2026-10-29T08:57:28.237Z",
+          "startedAt": "2026-10-29T08:57:28.237Z",
           "duration": 1295,
           "activities": [
             {
@@ -2192,6 +2224,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4305",
           "timestamp": "2026-11-16T00:46:25.795Z",
+          "startedAt": "2026-11-16T00:46:25.795Z",
           "duration": 1081,
           "activities": [
             {
@@ -2257,6 +2290,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4309",
           "timestamp": "2026-11-16T05:30:12.998Z",
+          "startedAt": "2026-11-16T05:30:12.998Z",
           "duration": 2159,
           "activities": [
             {
@@ -2322,6 +2356,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4316",
           "timestamp": "2026-11-18T06:25:42.458Z",
+          "startedAt": "2026-11-18T06:25:42.458Z",
           "duration": 2534,
           "activities": [
             {
@@ -2387,6 +2422,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4322",
           "timestamp": "2026-11-23T07:23:56.417Z",
+          "startedAt": "2026-11-23T07:23:56.417Z",
           "duration": 1398,
           "activities": [
             {
@@ -2452,6 +2488,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4332",
           "timestamp": "2026-11-26T01:35:34.587Z",
+          "startedAt": "2026-11-26T01:35:34.587Z",
           "duration": 1044,
           "activities": [
             {
@@ -2517,6 +2554,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4343",
           "timestamp": "2026-12-01T10:47:53.375Z",
+          "startedAt": "2026-12-01T10:47:53.375Z",
           "duration": 956,
           "activities": [
             {
@@ -2582,6 +2620,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4352",
           "timestamp": "2026-12-10T04:42:32.715Z",
+          "startedAt": "2026-12-10T04:42:32.715Z",
           "duration": 1053,
           "activities": [
             {
@@ -2647,6 +2686,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4357",
           "timestamp": "2026-12-11T04:39:04.002Z",
+          "startedAt": "2026-12-11T04:39:04.002Z",
           "duration": 1086,
           "activities": [
             {
@@ -2712,6 +2752,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4366",
           "timestamp": "2026-12-16T19:30:51.766Z",
+          "startedAt": "2026-12-16T19:30:51.766Z",
           "duration": 1013,
           "activities": [
             {
@@ -2777,6 +2818,7 @@ window.__SERENITY_REPORT_DATA__ = {
           "outcome": "SUCCESS",
           "run": "4374",
           "timestamp": "2026-12-19T06:27:55.986Z",
+          "startedAt": "2026-12-19T06:27:55.986Z",
           "duration": 1127,
           "activities": [
             {
@@ -2832,6 +2874,72 @@ window.__SERENITY_REPORT_DATA__ = {
               "artifacts": [
                 {
                   "path": "test-runs/4374/serenity-js-mocha-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-alice-ensures-that---current-page----59c8d4a215.png",
+                  "type": "screenshot"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "outcome": "SUCCESS",
+          "run": "4378",
+          "timestamp": "2026-12-22T01:08:20.697Z",
+          "startedAt": "2026-12-22T01:08:20.697Z",
+          "duration": 934,
+          "activities": [
+            {
+              "name": "Alice disables synchronisation with Angular",
+              "outcome": "SUCCESS",
+              "duration": 6,
+              "children": [],
+              "type": "Interaction",
+              "startedAt": "2026-12-22T01:08:20.719Z",
+              "location": {
+                "path": "/__w/serenity-js-mocha-protractor-template/serenity-js-mocha-protractor-template/spec/serenity-js_website.spec.ts",
+                "line": 12,
+                "column": 24
+              },
+              "artifacts": [
+                {
+                  "path": "test-runs/4378/serenity-js-mocha-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-alice-disables-synchronisation-with--9f32f42d7f.png",
+                  "type": "screenshot"
+                }
+              ]
+            },
+            {
+              "name": "Alice navigates to \"https://serenity-js.org\"",
+              "outcome": "SUCCESS",
+              "duration": 728,
+              "children": [],
+              "type": "Interaction",
+              "startedAt": "2026-12-22T01:08:20.766Z",
+              "location": {
+                "path": "/__w/serenity-js-mocha-protractor-template/serenity-js-mocha-protractor-template/spec/serenity-js_website.spec.ts",
+                "line": 13,
+                "column": 22
+              },
+              "artifacts": [
+                {
+                  "path": "test-runs/4378/serenity-js-mocha-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-alice-navigates-to--https---serenity-59c8d4a215.png",
+                  "type": "screenshot"
+                }
+              ]
+            },
+            {
+              "name": "Alice ensures that <<current page>>.title() does include \"Serenity/JS\"",
+              "outcome": "SUCCESS",
+              "duration": 13,
+              "children": [],
+              "type": "Interaction",
+              "startedAt": "2026-12-22T01:08:21.555Z",
+              "location": {
+                "path": "/__w/serenity-js-mocha-protractor-template/serenity-js-mocha-protractor-template/spec/serenity-js_website.spec.ts",
+                "line": 14,
+                "column": 20
+              },
+              "artifacts": [
+                {
+                  "path": "test-runs/4378/serenity-js-mocha-protractor-template-1/screenshot-linux-chrome-129-0-6668-100-alice-ensures-that---current-page----59c8d4a215.png",
                   "type": "screenshot"
                 }
               ]
@@ -3965,6 +4073,32 @@ window.__SERENITY_REPORT_DATA__ = {
         "consistency": 100,
         "completeness": 100
       }
+    },
+    {
+      "timestamp": "2026-12-22T01:08:20.697Z",
+      "duration": 934,
+      "outcomes": {
+        "passed": 1,
+        "failed": 0,
+        "pending": 0,
+        "skipped": 0,
+        "compromised": 0,
+        "error": 0
+      },
+      "label": "4378",
+      "slowest": 934,
+      "fastest": 934,
+      "average": 934,
+      "commit": "c8aea90ff35006f2816093039b6a37d480f339fe",
+      "branch": "main",
+      "ciJobUrl": "https://github.com/serenity-js/serenity-js-mocha-protractor-template/actions/runs/50941549863",
+      "repositoryUrl": "https://github.com/serenity-js/serenity-js-mocha-protractor-template",
+      "score": {
+        "confidence": 100,
+        "passRate": 100,
+        "consistency": 100,
+        "completeness": 100
+      }
     }
   ],
   "tags": [
@@ -4019,7 +4153,7 @@ window.__SERENITY_REPORT_DATA__ = {
       "version": "7.0.0-1024-azure",
       "arch": "x64"
     },
-    "serenityVersion": "3.49.3",
+    "serenityVersion": "3.50.0",
     "testRunner": {
       "name": "Mocha",
       "version": "12.0.3"
@@ -4032,12 +4166,12 @@ window.__SERENITY_REPORT_DATA__ = {
     ],
     "ci": {
       "provider": "GitHub Actions",
-      "buildNumber": "4374",
+      "buildNumber": "4378",
       "branch": "main",
-      "commit": "f687dd93429465fa60f50ebf0a7fda0b3b94e61e",
-      "commitMessage": "fix(deps): update serenity/js and playwright (#1182)",
+      "commit": "c8aea90ff35006f2816093039b6a37d480f339fe",
+      "commitMessage": "fix(deps): update serenity/js and playwright to ^3.50.0 (#1183)",
       "commitAuthor": "renovate[bot]",
-      "jobUrl": "https://github.com/serenity-js/serenity-js-mocha-protractor-template/actions/runs/50454268215",
+      "jobUrl": "https://github.com/serenity-js/serenity-js-mocha-protractor-template/actions/runs/50941549863",
       "workflow": "build",
       "repositoryUrl": "https://github.com/serenity-js/serenity-js-mocha-protractor-template",
       "triggeredBy": "renovate[bot]"
@@ -4075,6 +4209,7 @@ window.__SERENITY_REPORT_DATA__ = {
             "name": "tells people what they're reading",
             "outcome": "SUCCESS",
             "executionHistory": [
+              "SUCCESS",
               "SUCCESS",
               "SUCCESS",
               "SUCCESS",
