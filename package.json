@@ -57,6 +57,6 @@
     "eslint-plugin-unused-imports": "^3.2.0",
     "ts-node": "^10.9.2",
     "tiny-types": "^2.2.1",
-    "typescript": "^5.9.3"
+    "typescript": "^7.1.2"
   }
 }
